@@ -1,0 +1,8 @@
+{
+  "name": "bot-bedrock",
+  "version": "1.0.0",
+  "main": "bot-bedrock.js",
+  "dependencies": {
+    "bedrock-protocol": "^3.48.1"
+  }
+}
